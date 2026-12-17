@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Naveen Harijan, a 3rd-semester B.E. Computer Science and Engineering student at RYMEC, Ballari (VTU).">
+  <meta name="author" content="Naveen Harijan">
+  <title>Naveen Harijan | B.E. CSE Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <!-- Optional Google Fonts with system font fallbacks in style.css for offline viewing -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Accessible skip link for keyboard users -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient futuristic background layers -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+  </div>
+
+  <!-- =====================================================================
+       HEADER & CSS-ONLY RESPONSIVE NAVIGATION
+       ===================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Naveen Harijan Home">
+        <span class="brand-logo" aria-hidden="true">NH</span>
+        <span class="brand-text">
+          <span class="brand-name">Naveen Harijan</span>
+          <span class="brand-sub">CSE &bull; VTU</span>
+        </span>
+      </a>
+
+      <!-- CSS-only mobile menu toggle (no JavaScript required) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open or close navigation menu">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ===================================================================
+         1. HOME / HERO SECTION
+         =================================================================== -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.E. CSE &bull; 3rd Semester &bull; RYMEC, Ballari</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="gradient-text">Naveen Harijan</span>
+          </h1>
+
+          <p class="hero-headline">
+            Aspiring Software Developer &amp; Computer Science Engineering Student
+          </p>
+
+          <p class="hero-description">
+            Currently pursuing my B.E. in Computer Science and Engineering under VTU in
+            Ballari, Karnataka. I enjoy turning logic into clean software, strengthening
+            my core programming foundations, and building responsive web experiences.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            <a href="#about" class="btn btn-ghost">About Me</a>
+          </div>
+
+          <ul class="hero-meta" aria-label="Quick profile highlights">
+            <li>
+              <span class="meta-label">University</span>
+              <span class="meta-value">VTU</span>
+            </li>
+            <li>
+              <span class="meta-label">Location</span>
+              <span class="meta-value">Ballari, Karnataka</span>
+            </li>
+            <li>
+              <span class="meta-label">Focus</span>
+              <span class="meta-value">Web &amp; Core CS</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hero Visual: NH Avatar + Editable Profile Image Placeholder -->
+        <div class="hero-visual">
+          <div class="identity-card glass-card">
+            <div class="orbit-ring" aria-hidden="true"></div>
+            <div class="orbit-ring orbit-ring-inner" aria-hidden="true"></div>
+
+            <figure class="profile-frame">
+              <!-- Replace images/profile-placeholder.svg with your own photo (e.g., images/naveen-photo.jpg) -->
+              <img
+                src="images/profile-placeholder.svg"
+                alt="Profile image placeholder for Naveen Harijan with NH monogram"
+                class="profile-image"
+                width="400"
+                height="400"
+              >
+              <figcaption class="sr-only">
+                Profile placeholder image for Naveen Harijan. Replace with a personal photo in the images folder.
+              </figcaption>
+            </figure>
+
+            <!-- NH Avatar Emblem Badge -->
+            <div class="nh-avatar-badge" aria-label="NH Monogram Avatar">
+              <span class="nh-avatar-letters">NH</span>
+              <span class="nh-avatar-caption">B.E. CSE</span>
+            </div>
+
+            <div class="telemetry-bar">
+              <div class="telemetry-item">
+                <span class="telemetry-key">COLLEGE</span>
+                <span class="telemetry-val">RYMEC, Ballari</span>
+              </div>
+              <div class="telemetry-item">
+                <span class="telemetry-key">SEMESTER</span>
+                <span class="telemetry-val">03 / 08</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         2. ABOUT SECTION
+         =================================================================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">01 // INTRODUCTION</span>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">
+            Passionate about writing structured code, learning modern technologies, and solving real-world problems.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-card about-narrative">
+            <h3>Building Strong Foundations in Software Engineering</h3>
+            <p>
+              I am <strong>Naveen Harijan</strong>, a 3rd-semester
+              <strong>B.E. Computer Science and Engineering</strong> student at
+              <strong>RYMEC, Ballari</strong>, affiliated with <strong>Visvesvaraya Technological University (VTU)</strong>,
+              located in Ballari, Karnataka, India.
+            </p>
+            <p>
+              My journey in technology is centered around understanding how software works from the ground up.
+              Alongside academic coursework in C programming and data structures, I actively practice
+              object-oriented programming in Java, build clean interfaces with HTML5 and CSS3, and explore
+              JavaScript and version control with Git and GitHub.
+            </p>
+            <p>
+              I believe great software comes from curiosity, consistent practice, and attention to clarity.
+              Each project I build helps me bridge classroom theory with practical software development.
+            </p>
+          </article>
+
+          <div class="about-highlights">
+            <div class="glass-card highlight-tile">
+              <span class="tile-label">Degree Program</span>
+              <strong class="tile-value">B.E. Computer Science &amp; Engineering</strong>
+              <span class="tile-note">3rd Semester Undergraduate</span>
+            </div>
+            <div class="glass-card highlight-tile">
+              <span class="tile-label">Institution</span>
+              <strong class="tile-value">RYMEC, Ballari</strong>
+              <span class="tile-note">Affiliated to VTU</span>
+            </div>
+            <div class="glass-card highlight-tile">
+              <span class="tile-label">Location</span>
+              <strong class="tile-value">Ballari, Karnataka</strong>
+              <span class="tile-note">India</span>
+            </div>
+            <div class="glass-card highlight-tile">
+              <span class="tile-label">Core Interest</span>
+              <strong class="tile-value">Software &amp; Web Development</strong>
+              <span class="tile-note">Clean Code &amp; Problem Solving</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. SKILLS SECTION (Editable Beginner-Friendly Indicators)
+         =================================================================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">02 // TECHNICAL STACK</span>
+          <h2 class="section-title">Core <span class="gradient-text">Skills</span></h2>
+          <p class="section-subtitle">
+            Technologies and tools I am learning and applying across coursework and personal projects.
+          </p>
+        </div>
+
+        <!--
+          HOW TO EDIT SKILL INDICATORS:
+          1. Change the stage badge text (e.g., "Comfortable", "Building", "Learning").
+          2. Update "--skill-level: XX%;" on the .skill-card style attribute and match the visible percentage text.
+        -->
+        <div class="skills-grid">
+          <article class="glass-card skill-card" style="--skill-level: 80%;">
+            <div class="skill-top">
+              <span class="skill-badge-icon" aria-hidden="true">&lt;/&gt;</span>
+              <span class="skill-stage stage-comfortable">Comfortable</span>
+            </div>
+            <h3 class="skill-name">HTML5</h3>
+            <p class="skill-desc">Semantic markup, accessible document structure, and clean form design.</p>
+            <div class="skill-meter-wrap">
+              <div class="skill-meter-head">
+                <span>Proficiency</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-track" role="img" aria-label="HTML5 proficiency 80 percent">
+                <span class="skill-fill"></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card" style="--skill-level: 75%;">
+            <div class="skill-top">
+              <span class="skill-badge-icon" aria-hidden="true">{ }</span>
+              <span class="skill-stage stage-comfortable">Comfortable</span>
+            </div>
+            <h3 class="skill-name">CSS3</h3>
+            <p class="skill-desc">CSS Grid, Flexbox, responsive media queries, custom properties, and animations.</p>
+            <div class="skill-meter-wrap">
+              <div class="skill-meter-head">
+                <span>Proficiency</span>
+                <span class="skill-percent">75%</span>
+              </div>
+              <div class="skill-track" role="img" aria-label="CSS3 proficiency 75 percent">
+                <span class="skill-fill"></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card" style="--skill-level: 70%;">
+            <div class="skill-top">
+              <span class="skill-badge-icon" aria-hidden="true">C</span>
+              <span class="skill-stage stage-building">Building</span>
+            </div>
+            <h3 class="skill-name">C</h3>
+            <p class="skill-desc">Procedural programming, pointers, structures, and foundational data structures.</p>
+            <div class="skill-meter-wrap">
+              <div class="skill-meter-head">
+                <span>Proficiency</span>
+                <span class="skill-percent">70%</span>
+              </div>
+              <div class="skill-track" role="img" aria-label="C programming proficiency 70 percent">
+                <span class="skill-fill"></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card" style="--skill-level: 65%;">
+            <div class="skill-top">
+              <span class="skill-badge-icon" aria-hidden="true">JV</span>
+              <span class="skill-stage stage-building">Building</span>
+            </div>
+            <h3 class="skill-name">Java</h3>
+            <p class="skill-desc">Object-oriented principles, classes, inheritance, and algorithmic problem solving.</p>
+            <div class="skill-meter-wrap">
+              <div class="skill-meter-head">
+                <span>Proficiency</span>
+                <span class="skill-percent">65%</span>
+              </div>
+              <div class="skill-track" role="img" aria-label="Java proficiency 65 percent">
+                <span class="skill-fill"></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card" style="--skill-level: 50%;">
+            <div class="skill-top">
+              <span class="skill-badge-icon" aria-hidden="true">JS</span>
+              <span class="skill-stage stage-learning">Learning</span>
+            </div>
+            <h3 class="skill-name">JavaScript</h3>
+            <p class="skill-desc">Core syntax, DOM fundamentals, and interactive web programming concepts.</p>
+            <div class="skill-meter-wrap">
+              <div class="skill-meter-head">
+                <span>Proficiency</span>
+                <span class="skill-percent">50%</span>
+              </div>
+              <div class="skill-track" role="img" aria-label="JavaScript proficiency 50 percent">
+                <span class="skill-fill"></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card" style="--skill-level: 65%;">
+            <div class="skill-top">
+              <span class="skill-badge-icon" aria-hidden="true">GIT</span>
+              <span class="skill-stage stage-building">Building</span>
+            </div>
+            <h3 class="skill-name">Git</h3>
+            <p class="skill-desc">Tracking code history, staging commits, branching, and local workflow management.</p>
+            <div class="skill-meter-wrap">
+              <div class="skill-meter-head">
+                <span>Proficiency</span>
+                <span class="skill-percent">65%</span>
+              </div>
+              <div class="skill-track" role="img" aria-label="Git proficiency 65 percent">
+                <span class="skill-fill"></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card" style="--skill-level: 65%;">
+            <div class="skill-top">
+              <span class="skill-badge-icon" aria-hidden="true">GH</span>
+              <span class="skill-stage stage-building">Building</span>
+            </div>
+            <h3 class="skill-name">GitHub</h3>
+            <p class="skill-desc">Hosting repositories, documenting projects with READMEs, and collaborating online.</p>
+            <div class="skill-meter-wrap">
+              <div class="skill-meter-head">
+                <span>Proficiency</span>
+                <span class="skill-percent">65%</span>
+              </div>
+              <div class="skill-track" role="img" aria-label="GitHub proficiency 65 percent">
+                <span class="skill-fill"></span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="section-footnote">
+          Skill indicators reflect current 3rd-semester self-assessment and can be updated directly in <code>index.html</code>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. PROJECTS SECTION
+         =================================================================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">03 // FEATURED WORK</span>
+          <h2 class="section-title">Academic &amp; Personal <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">
+            Hands-on builds applying web design, structured programming, and problem-solving concepts.
+          </p>
+        </div>
+
+        <!-- Replace "yourusername" in the GitHub URLs below with your actual GitHub username -->
+        <div class="projects-grid">
+          <article class="glass-card project-card">
+            <div class="project-banner banner-cyan" aria-hidden="true">
+              <span class="project-code-tag">01 // WEB DESIGN</span>
+              <div class="banner-bars">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-head">
+                <h3 class="project-title">Personal Portfolio</h3>
+                <span class="project-status status-completed">Completed</span>
+              </div>
+              <p class="project-desc">
+                A futuristic, responsive personal portfolio website engineered purely with semantic HTML5 and modern CSS3—featuring glassmorphism, CSS Grid, Flexbox, keyframe animations, and zero-JavaScript mobile navigation.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Grid &amp; Flexbox</li>
+                <li>Responsive UI</li>
+              </ul>
+              <div class="project-footer">
+                <a
+                  href="https://github.com/yourusername/naveen-portfolio-html-css"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                >
+                  <svg class="link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                  </svg>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card">
+            <div class="project-banner banner-blue" aria-hidden="true">
+              <span class="project-code-tag">02 // SOFTWARE DEV</span>
+              <div class="banner-bars">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-head">
+                <h3 class="project-title">Student Management System</h3>
+                <span class="project-status status-progress">In Progress</span>
+              </div>
+              <p class="project-desc">
+                An academic record management application designed to store, search, update, and display student profiles and subject details while applying structured programming and modular logic.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>C / Java</li>
+                <li>File Handling</li>
+                <li>Data Records</li>
+              </ul>
+              <div class="project-footer">
+                <a
+                  href="https://github.com/yourusername/student-management-system"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                >
+                  <svg class="link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                  </svg>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card">
+            <div class="project-banner banner-teal" aria-hidden="true">
+              <span class="project-code-tag">03 // SMART SYSTEMS</span>
+              <div class="banner-bars">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-head">
+                <h3 class="project-title">Smart Waste Segregation System</h3>
+                <span class="project-status status-prototype">Academic Prototype</span>
+              </div>
+              <p class="project-desc">
+                A sustainability-focused engineering concept exploring automated classification of wet, dry, and metallic waste streams using sensor-driven logic to encourage cleaner waste disposal practices.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>Sensor Logic</li>
+                <li>Automation Concept</li>
+                <li>Clean Tech</li>
+              </ul>
+              <div class="project-footer">
+                <a
+                  href="https://github.com/yourusername/smart-waste-segregation-system"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                >
+                  <svg class="link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                  </svg>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card">
+            <div class="project-banner banner-indigo" aria-hidden="true">
+              <span class="project-code-tag">04 // ALGORITHMS</span>
+              <div class="banner-bars">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-head">
+                <h3 class="project-title">Programming &amp; Data Structures</h3>
+                <span class="project-status status-ongoing">Ongoing Practice</span>
+              </div>
+              <p class="project-desc">
+                A growing repository of C and Java implementations covering arrays, linked lists, stacks, queues, recursion, searching, and sorting algorithms built alongside 3rd-semester CSE coursework.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>C</li>
+                <li>Java</li>
+                <li>Data Structures</li>
+                <li>Git</li>
+              </ul>
+              <div class="project-footer">
+                <a
+                  href="https://github.com/yourusername/programming-and-data-structures"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                >
+                  <svg class="link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                  </svg>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. EDUCATION SECTION
+         =================================================================== -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">04 // ACADEMIC PATH</span>
+          <h2 class="section-title">Education <span class="gradient-text">Timeline</span></h2>
+          <p class="section-subtitle">
+            Current engineering degree details and editable placeholders for previous academic milestones.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <!-- Current Engineering Details -->
+          <li class="timeline-item">
+            <div class="timeline-marker active" aria-hidden="true"></div>
+            <article class="glass-card timeline-card">
+              <div class="timeline-header">
+                <span class="timeline-period">Current &bull; 3rd Semester</span>
+                <span class="timeline-badge badge-live">Pursuing</span>
+              </div>
+              <h3 class="timeline-title">B.E. in Computer Science and Engineering</h3>
+              <p class="timeline-institution">
+                <strong>RYMEC, Ballari</strong> &mdash; Affiliated to <strong>VTU</strong> (Visvesvaraya Technological University)
+              </p>
+              <p class="timeline-meta">Location: Ballari, Karnataka, India</p>
+              <p class="timeline-desc">
+                Building core competencies in programming with C and Java, data structures, computer organization, and foundational web development.
+              </p>
+            </article>
+          </li>
+
+          <!-- Editable Placeholder: Class 12 / Pre-University -->
+          <li class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="glass-card timeline-card placeholder-card">
+              <div class="timeline-header">
+                <span class="timeline-period">[Year Range Placeholder]</span>
+                <span class="timeline-badge badge-placeholder">Editable Placeholder</span>
+              </div>
+              <h3 class="timeline-title">Pre-University / Class 12 (PUC / 10+2)</h3>
+              <p class="timeline-institution">
+                [Enter PU College / Higher Secondary School Name], [City, State]
+              </p>
+              <p class="timeline-meta">
+                Stream: [e.g., Science &ndash; PCMC / PCMB] &bull; Board: [Board Name] &bull; Score: [Percentage / Grade]
+              </p>
+              <p class="timeline-desc">
+                Replace this placeholder block in <code>index.html</code> with your verified Pre-University / Class 12 academic details.
+              </p>
+            </article>
+          </li>
+
+          <!-- Editable Placeholder: Class 10 / Secondary School -->
+          <li class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="glass-card timeline-card placeholder-card">
+              <div class="timeline-header">
+                <span class="timeline-period">[Year Placeholder]</span>
+                <span class="timeline-badge badge-placeholder">Editable Placeholder</span>
+              </div>
+              <h3 class="timeline-title">Secondary School / Class 10 (SSLC / 10th)</h3>
+              <p class="timeline-institution">
+                [Enter High School Name], [City, State]
+              </p>
+              <p class="timeline-meta">
+                Board: [e.g., Karnataka SSLC / CBSE] &bull; Score: [Percentage / CGPA]
+              </p>
+              <p class="timeline-desc">
+                Replace this placeholder block in <code>index.html</code> with your verified Class 10 school and board details.
+              </p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. CERTIFICATIONS & ACHIEVEMENTS (Editable Placeholders Only)
+         =================================================================== -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">05 // CREDENTIALS</span>
+          <h2 class="section-title">Certifications &amp; <span class="gradient-text">Achievements</span></h2>
+          <p class="section-subtitle">
+            Editable credential template slots ready to be updated with verified certificates, workshops, and milestones.
+          </p>
+        </div>
+
+        <!--
+          CERTIFICATION PLACEHOLDERS:
+          No fabricated achievements are included. Replace each card's bracketed text
+          with your actual certificate title, issuer, date, and verification link.
+        -->
+        <div class="cert-grid">
+          <article class="glass-card cert-card placeholder-card">
+            <div class="cert-top">
+              <span class="cert-slot">SLOT 01</span>
+              <span class="timeline-badge badge-placeholder">Editable Placeholder</span>
+            </div>
+            <h3 class="cert-title">[Certificate Title Placeholder]</h3>
+            <p class="cert-issuer">Issued by: [Organization / Platform Name]</p>
+            <p class="cert-date">Date: [Month Year] &bull; Credential ID: [Optional ID]</p>
+            <p class="cert-note">
+              Replace with a completed programming, web development, or CS course certificate.
+            </p>
+            <span class="cert-link-placeholder">[Add Credential URL in index.html]</span>
+          </article>
+
+          <article class="glass-card cert-card placeholder-card">
+            <div class="cert-top">
+              <span class="cert-slot">SLOT 02</span>
+              <span class="timeline-badge badge-placeholder">Editable Placeholder</span>
+            </div>
+            <h3 class="cert-title">[Workshop / Bootcamp Placeholder]</h3>
+            <p class="cert-issuer">Issued by: [College / Technical Community]</p>
+            <p class="cert-date">Date: [Month Year] &bull; Type: [Workshop / Seminar]</p>
+            <p class="cert-note">
+              Replace with verified technical workshops, hackathons, or VTU / RYMEC events attended.
+            </p>
+            <span class="cert-link-placeholder">[Add Credential URL in index.html]</span>
+          </article>
+
+          <article class="glass-card cert-card placeholder-card">
+            <div class="cert-top">
+              <span class="cert-slot">SLOT 03</span>
+              <span class="timeline-badge badge-placeholder">Editable Placeholder</span>
+            </div>
+            <h3 class="cert-title">[Achievement / Recognition Placeholder]</h3>
+            <p class="cert-issuer">Awarded by: [Institution / Event Name]</p>
+            <p class="cert-date">Date: [Month Year] &bull; Category: [Academic / Technical]</p>
+            <p class="cert-note">
+              Replace with verified academic recognitions, coding challenge milestones, or project honors.
+            </p>
+            <span class="cert-link-placeholder">[Add Reference URL in index.html]</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. CONTACT SECTION
+         =================================================================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">06 // CONNECT</span>
+          <h2 class="section-title">Get in <span class="gradient-text">Touch</span></h2>
+          <p class="section-subtitle">
+            Open to learning opportunities, student collaborations, and entry-level technical discussions.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Contact & Social Links -->
+          <div class="contact-info">
+            <div class="glass-card contact-card">
+              <h3>Contact Details</h3>
+              <p class="contact-intro">
+                Feel free to connect via GitHub, LinkedIn, or email. Replace the placeholder handles below with your active profile URLs.
+              </p>
+
+              <ul class="contact-links">
+                <li>
+                  <a href="mailto:naveen.harijan.placeholder@example.com" class="contact-item">
+                    <span class="contact-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="5" width="18" height="14" rx="2" />
+                        <path d="M3 7l9 6 9-6" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </span>
+                    <span class="contact-item-text">
+                      <span class="contact-item-label">Email</span>
+                      <span class="contact-item-value">naveen.harijan.placeholder@example.com</span>
+                    </span>
+                  </a>
+                </li>
+
+                <li>
+                  <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="contact-item">
+                    <span class="contact-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                      </svg>
+                    </span>
+                    <span class="contact-item-text">
+                      <span class="contact-item-label">GitHub</span>
+                      <span class="contact-item-value">github.com/yourusername</span>
+                    </span>
+                  </a>
+                </li>
+
+                <li>
+                  <a href="https://www.linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" class="contact-item">
+                    <span class="contact-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                      </svg>
+                    </span>
+                    <span class="contact-item-text">
+                      <span class="contact-item-label">LinkedIn</span>
+                      <span class="contact-item-value">linkedin.com/in/yourusername</span>
+                    </span>
+                  </a>
+                </li>
+              </ul>
+
+              <div class="location-pill">
+                <svg class="loc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 21s-6-5.686-6-10a6 6 0 1112 0c0 4.314-6 10-6 10z" />
+                  <circle cx="12" cy="11" r="2.2" />
+                </svg>
+                <span>Ballari, Karnataka, India</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accessible Contact Form with Clear Backend Requirement Notice -->
+          <div class="glass-card contact-form-card">
+            <h3>Send a Message</h3>
+            <form class="contact-form" action="#" method="post">
+              <div class="form-group">
+                <label for="contact-name">Your Name</label>
+                <input
+                  id="contact-name"
+                  name="name"
+                  type="text"
+                  placeholder="Enter your full name"
+                  autocomplete="name"
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input
+                  id="contact-email"
+                  name="email"
+                  type="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-submit">
+                <span>Send Message</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+
+              <p class="form-notice" role="note">
+                <strong>Backend / External Service Required:</strong> This portfolio is built purely with static HTML5 and CSS3 (without JavaScript or a server). To actually send messages from this form, connect the <code>action</code> attribute to a backend server or an external form service (such as Formspree, Web3Forms, or Netlify Forms), or contact me directly using the email and social links beside this form.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       8. FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-logo brand-logo-sm" aria-hidden="true">NH</span>
+        <div>
+          <p class="footer-name">Naveen Harijan</p>
+          <p class="footer-tagline">B.E. Computer Science and Engineering &bull; RYMEC, Ballari (VTU)</p>
+        </div>
+      </div>
+
+      <nav class="footer-socials" aria-label="Social links">
+        <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+        <a href="https://www.linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+        <a href="mailto:naveen.harijan.placeholder@example.com" aria-label="Email">Email</a>
+      </nav>
+
+      <p class="footer-copy">
+        &copy; 2026 Naveen Harijan. All rights reserved. &bull; Built with pure HTML5 &amp; CSS3.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
